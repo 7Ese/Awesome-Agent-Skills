@@ -1371,6 +1371,16 @@ export const skills: Skill[] = [
         docsUrl: 'https://github.com/topics/sales',
         stars: 0,
     }
+    {
+        id: 'viralforge',
+        name: 'ViralForge',
+        description: 'Analyze local video structure and export editable VFML projects through CLI and MCP.',
+        category: 'creative',
+        source: 'community',
+        tags: ['Video', 'MCP', 'CLI'],
+        repoUrl: 'https://github.com/fendouai/ViralForge/tree/main/skills/viralforge',
+        featured: false,
+    },
 ];
 
 export const getSkillsBySource = (source: string) =>
