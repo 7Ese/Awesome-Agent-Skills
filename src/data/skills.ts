@@ -1371,6 +1371,16 @@ export const skills: Skill[] = [
         docsUrl: 'https://github.com/topics/sales',
         stars: 0,
     }
+    {
+        id: 'lynote-ai-tutor',
+        name: 'Lynote AI Study Agent',
+        description: 'Source-grounded study planning and quizzes with a Python permission registry.',
+        category: 'productivity',
+        source: 'community',
+        tags: ['Education', 'Python', 'Agent Skills'],
+        repoUrl: 'https://github.com/lynote-ai/ai-study-agent/tree/main/skills/ai-tutor',
+        featured: false,
+    },
 ];
 
 export const getSkillsBySource = (source: string) =>
